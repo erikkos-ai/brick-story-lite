@@ -1,0 +1,136 @@
+{
+ "title": "Stuck on an island but it's 2026",
+ "cast": {
+  "sam": {
+   "base": "boy"
+  },
+  "rider": {
+   "base": "chef",
+   "voice": "en-US-GuyNeural"
+  }
+ },
+ "shots": [
+  {
+   "set": "beach",
+   "camera": "wide",
+   "cast": {
+    "sam": {
+     "at": [
+      0
+     ],
+     "mood": "worried",
+     "do": [
+      {
+       "move": "wave",
+       "at": "line1",
+       "for": 1.2
+      }
+     ]
+    }
+   },
+   "lines": [
+    {
+     "who": "sam",
+     "text": "Help! Somebody! Please!"
+    }
+   ]
+  },
+  {
+   "set": "beach",
+   "camera": "medium",
+   "cast": {
+    "sam": {
+     "at": [
+      0
+     ],
+     "hold": "phone",
+     "mood": "shocked",
+     "then": "happy",
+     "then_at": "line1"
+    }
+   },
+   "lines": [
+    {
+     "who": "sam",
+     "text": "Wait. I have signal!"
+    }
+   ],
+   "sounds": [
+    {
+     "sound": "ding",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "set": "beach",
+   "camera": "two",
+   "cast": {
+    "sam": {
+     "at": [
+      2.0
+     ],
+     "turn": -35,
+     "mood": "happy"
+    },
+    "rider": {
+     "at": [
+      -2.0
+     ],
+     "turn": 35,
+     "hold": "pizza",
+     "do": [
+      {
+       "move": "walk_in_left",
+       "for": 1.4
+      }
+     ]
+    }
+   },
+   "start": 1.8,
+   "lines": [
+    {
+     "who": "rider",
+     "text": "One large pepperoni?"
+    },
+    {
+     "who": "sam",
+     "text": "Yes! Thank you!"
+    }
+   ]
+  },
+  {
+   "set": "beach",
+   "camera": "medium",
+   "cast": {
+    "sam": {
+     "at": [
+      0
+     ],
+     "hold": "pizza",
+     "mood": "proud",
+     "then": "shocked",
+     "then_at": "line1",
+     "do": [
+      {
+       "move": "look_left",
+       "at": 0.7
+      },
+      {
+       "move": "look_camera",
+       "at": "line1"
+      }
+     ]
+    }
+   },
+   "start": 1.2,
+   "lines": [
+    {
+     "who": "sam",
+     "text": "I should have asked for the boat."
+    }
+   ],
+   "end": 0.8
+  }
+ ]
+}
