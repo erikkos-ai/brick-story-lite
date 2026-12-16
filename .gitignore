@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+stories/*/out/
+stories/*/work/
+catalog/tmp/
+*.mp4
+*.wav
+*.mp3
